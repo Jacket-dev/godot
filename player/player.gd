@@ -3,10 +3,14 @@ signal hit
 @export var speed:int = 400
 var screen_size
 
+enum state {normal,god}
+
+@export var active_state:state
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	screen_size=get_viewport_rect().size
-	# hide()
+	hide()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -40,9 +44,10 @@ func _process(delta: float) -> void:
 
 
 func _on_body_entered(body: Node2D) -> void:
-	hide()
-	hit.emit()
-	$CollisionShape2D.set_deferred("disabled",true)
+	if active_state==state.normal:
+		hide()
+		hit.emit()
+		$CollisionShape2D.set_deferred("disabled",true)
 	
 func start(pos):
 	position=pos

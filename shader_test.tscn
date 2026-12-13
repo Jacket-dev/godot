@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cm4fd3lqtt1hf"]
+
+[ext_resource type="Shader" uid="uid://c14orjh3mdnqx" path="res://new_shader.tres" id="1_s37jj"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_li7c4"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fqt1l"]
+render_priority = 0
+shader = ExtResource("1_s37jj")
+shader_parameter/ColorParameter = Color(0, 0, 0, 1)
+
+[node name="ShaderTest" type="Node3D" unique_id=510771313]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=516569731]
+mesh = SubResource("BoxMesh_li7c4")
+surface_material_override/0 = SubResource("ShaderMaterial_fqt1l")

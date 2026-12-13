@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://declnujfgt20g"]
+
+[ext_resource type="Script" uid="uid://3ph0whj4xe15" path="res://mouse_test.gd" id="1_8x0ln"]
+[ext_resource type="Texture2D" uid="uid://bvru4kh0o2t8t" path="res://icon.svg" id="2_80i5f"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_trnip"]
+size = Vector3(50, 50, 1)
+
+[node name="MouseTest" type="Node2D" unique_id=601616227]
+script = ExtResource("1_8x0ln")
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1155852368]
+position = Vector2(204, 350)
+rotation = -1.5707964
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=32046416]
+position = Vector2(204, 350)
+texture = ExtResource("2_80i5f")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1909724202]
+position = Vector2(171.8525, 97.75)
+mesh = SubResource("BoxMesh_trnip")
+texture = ExtResource("2_80i5f")

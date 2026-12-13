@@ -11,7 +11,9 @@ config_version=5
 [application]
 
 config/name="Godot 2D Tutorial"
+run/main_scene="uid://j7aom6hjp8dl"
 config/features=PackedStringArray("4.8", "Forward Plus")
+run/max_fps=240
 config/icon="res://icon.svg"
 
 [display]

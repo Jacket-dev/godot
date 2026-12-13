@@ -1,0 +1,10 @@
+[gd_resource type="VisualShader" format=3 uid="uid://c14orjh3mdnqx"]
+
+[sub_resource type="VisualShaderNodeColorParameter" id="VisualShaderNodeColorParameter_lsw1g"]
+parameter_name = "ColorParameter"
+default_value_enabled = true
+default_value = Color(0, 1, 1, 1)
+
+[resource]
+nodes/fragment/1/node = SubResource("VisualShaderNodeColorParameter_lsw1g")
+nodes/fragment/1/position = Vector2(-320, 220)

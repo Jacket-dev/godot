@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://uj05okrga8j8"]
 
-[ext_resource type="Script" uid="uid://s2fkbmx3kj47" path="res://mob.gd" id="1_1qmh0"]
+[ext_resource type="Script" uid="uid://s2fkbmx3kj47" path="res://mob/mob.gd" id="1_1qmh0"]
 [ext_resource type="Texture2D" uid="uid://cbqmfaopbkiku" path="res://dodge_the_creeps_2d_assets/art/enemyFlyingAlt_1.png" id="1_b3mxk"]
 [ext_resource type="Texture2D" uid="uid://cnff724g1ve2j" path="res://dodge_the_creeps_2d_assets/art/enemyFlyingAlt_2.png" id="2_1qmh0"]
 [ext_resource type="Texture2D" uid="uid://b4p27ujnaq4mf" path="res://dodge_the_creeps_2d_assets/art/enemySwimming_1.png" id="3_gfurk"]
@@ -48,7 +48,7 @@ animations = [{
 radius = 36.0
 height = 100.0
 
-[node name="Mob" type="RigidBody2D" unique_id=1176641981]
+[node name="Mob" type="RigidBody2D" unique_id=1176641981 groups=["mobs"]]
 collision_mask = 0
 gravity_scale = 0.0
 script = ExtResource("1_1qmh0")
@@ -64,3 +64,5 @@ rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_b3mxk")
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=763786186]
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
